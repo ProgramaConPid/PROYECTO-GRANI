@@ -1,6 +1,6 @@
 import './Accepted.css'
 
-const WA_URL = 'https://wa.me/573054844782'
+const WA_URL = 'https://wa.me/573016511163'
 
 export default function Accepted() {
   return (
