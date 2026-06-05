@@ -21,7 +21,7 @@ export default function Invitation({ onAccept }) {
       <div className="invitation__card" ref={cardRef}>
         <img src="/emoji-granizado.png" className="invitation__hero" alt="granizado" />
         <h1 className="invitation__title">
-          ¿Hola Ana, como estas? Te gustaría ir a tomar<br />
+          ¿Hola, como estas? Te gustaría ir a tomar<br />
           <span>granizado</span> conmigo?
         </h1>
         <p className="invitation__subtitle">Escoge tu favorito 👇</p>
