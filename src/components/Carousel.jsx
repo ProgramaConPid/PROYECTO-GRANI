@@ -2,10 +2,9 @@ import { useState } from 'react'
 import './Carousel.css'
 
 const SLIDES = [
-  { src: '/assets/granizados/granizado-1.png',  alt: 'Granizado 1' },
-  { src: '/assets/granizados/granizado-2.png',  alt: 'Granizado 2' },
-  { src: '/assets/granizados/granizado-3.jpeg', alt: 'Granizado 3' },
-  { src: '/assets/granizados/granizado-4.jpeg', alt: 'Granizado 4' },
+  { src: '/logos-moteles/logo-1.jpeg', alt: 'Opción 1' },
+  { src: '/logos-moteles/logo-2.jpeg', alt: 'Opción 2' },
+  { src: '/logos-moteles/logo-3.jpeg', alt: 'Opción 3' },
 ]
 
 export default function Carousel() {

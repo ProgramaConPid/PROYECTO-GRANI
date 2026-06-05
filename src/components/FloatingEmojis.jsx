@@ -42,22 +42,19 @@ export default function FloatingEmojis({ cardRect }) {
   return (
     <div className="floating-emojis" aria-hidden="true">
       {items.map((item) => (
-        <img
+        <span
           key={item.id}
-          src="/emoji-granizado.png"
           className="floating-emoji"
           style={{
             left: item.x,
             top: item.y,
-            width: item.size,
-            height: item.size,
+            fontSize: item.size,
             opacity: item.opacity,
-            transform: `rotate(${item.rotate}deg)`,
             animationDelay: `${item.delay}s`,
           }}
-          alt=""
-          draggable={false}
-        />
+        >
+          🔥
+        </span>
       ))}
     </div>
   )

@@ -8,6 +8,7 @@
 .floating-emoji {
   position: absolute;
   user-select: none;
+  line-height: 1;
   animation: float 4s ease-in-out infinite alternate;
 }
 

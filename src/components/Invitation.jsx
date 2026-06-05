@@ -19,12 +19,12 @@ export default function Invitation({ onAccept }) {
       <FloatingEmojis cardRect={cardRect} />
 
       <div className="invitation__card" ref={cardRef}>
-        <img src="/emoji-granizado.png" className="invitation__hero" alt="granizado" />
+        <p className="invitation__hero-emoji">🔥</p>
         <h1 className="invitation__title">
-          ¿Hola, como estas? Te gustaría ir a tomar<br />
-          <span>granizado</span> conmigo?
+          ¿Te gustaría ir a<br />
+          <span>motelear</span> conmigo?
         </h1>
-        <p className="invitation__subtitle">Escoge tu favorito 👇</p>
+        <p className="invitation__subtitle">Escoge el lugar 👇</p>
 
         <Carousel />
 

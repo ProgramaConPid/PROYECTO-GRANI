@@ -13,7 +13,7 @@
   border-radius: 16px;
   overflow: hidden;
   position: relative;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 28px rgba(255, 0, 60, 0.3);
 }
 
 .carousel__slide {
@@ -50,7 +50,8 @@
 }
 
 .carousel__arrow {
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
   border: none;
   border-radius: 50%;
   width: 36px;
@@ -67,7 +68,7 @@
 }
 
 .carousel__arrow:hover {
-  background: white;
+  background: rgba(255, 77, 109, 0.5);
   transform: scale(1.1);
 }
 
@@ -92,6 +93,6 @@
 }
 
 .carousel__dot--active {
-  background: #e05a9b;
+  background: #ff4d6d;
   transform: scale(1.2);
 }
