@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="400">
+  <rect width="560" height="400" fill="#FF9F50" opacity="0.3"/>
+  <text x="280" y="180" text-anchor="middle" font-size="80">🧊</text>
+  <text x="280" y="260" text-anchor="middle" font-size="32" fill="#333" font-family="sans-serif">Granizado de Limón</text>
+  <text x="280" y="310" text-anchor="middle" font-size="18" fill="#666" font-family="sans-serif">Agrega tu foto aquí</text>
+</svg>

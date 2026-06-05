@@ -1,0 +1,37 @@
+.runaway-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.runaway-btn {
+  width: 175px;
+  height: 48px;
+  background: #f0f0f0;
+  color: #555;
+  border: 2px solid #ddd;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: not-allowed;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  pointer-events: all;
+  transition: none;
+}
+
+/* When inside the overlay it needs absolute positioning */
+.runaway-overlay .runaway-btn {
+  position: absolute;
+}
+
+/* Only animate when explicitly enabled (after origin snap) */
+.runaway-btn--animated {
+  transition: left 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              top  0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.runaway-btn--inline {
+  position: static;
+}
