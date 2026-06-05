@@ -6,11 +6,11 @@ export default function Accepted() {
   return (
     <div className="accepted">
       <div className="accepted__card">
-        <img src="/emoji-granizado.png" className="accepted__hero" alt="granizado" />
+        <p className="accepted__hero-emoji">🔥</p>
         <h1 className="accepted__title">¡Sabía que dirías que sí! 😍</h1>
-        <img src="/gato-granizado.png" className="accepted__cat" alt="gato con granizado" />
+        <p className="accepted__devil">😈</p>
         <p className="accepted__subtitle">
-          Nos vemos pronto con el granizado más melo de la ciudad ✨
+          Nos vemos pronto moteliando en los mejores moteles de la ciudad ✨
         </p>
         <a
           className="accepted__wa"
